@@ -1,213 +1,240 @@
-<!DOCTYPE HTML>
-<!--
-	Minimaxing by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>Quality PC</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<!--[if lte IE 8]><script src="assets/js/ie/html5shiv.js"></script><![endif]-->
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<!--[if lte IE 9]><link rel="stylesheet" href="assets/css/ie9.css" /><![endif]-->
-	</head>
-	<body>
-		<div id="page-wrapper">
-			<div id="header-wrapper">
-				<div class="container">
-					<div class="row">
-						<div class="12u">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quality PC - Serving Oklahoma Since 1991</title>
+    <style>
+        /* Simple, clean styling inspired by your current layout */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #d6ddd3; /* Soft sage background */
+        }
+        /* Header & Navigation */
+        header {
+            background-color: #007799; /* Teal blue banner */
+            color: #fff;
+            padding: 20px;
+            border-bottom: 4px solid #005f7a;
+        }
+        .header-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo-box {
+            background: #fff;
+            color: #2b3a8c;
+            padding: 10px 15px;
+            font-weight: bold;
+            font-size: 1.2rem;
+            border-radius: 4px;
+            text-decoration: none;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            margin-left: 20px;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
 
-							<header id="header">
-								
-								<img src="images/qpclogo.jpg" alt="QPC" width="100" height="85" border="0" align="middle">
-								<nav id="nav">
-									<a href="index.html" class="current-page-item">Homepage</a>
-									
-								</nav>
-							</header>
+        /* Hero Banner */
+        .hero {
+            max-width: 1000px;
+            margin: 30px auto;
+            background-color: #fff;
+            padding: 15px;
+            border-radius: 4px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .hero-inner {
+            background-color: #7d9277; /* Olive/sage inner banner */
+            color: #fff;
+            text-align: center;
+            padding: 60px 20px;
+        }
+        .hero-inner h1 {
+            font-size: 2.5rem;
+            font-weight: normal;
+            margin-bottom: 10px;
+        }
+        .hero-inner p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
 
-						</div>
-					</div>
-				</div>
-			</div>
-			<div id="banner-wrapper">
-				<div class="container">
+        /* Main Content Area */
+        main {
+            max-width: 1000px;
+            margin: 0 auto 40px auto;
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 4px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+        @media (max-width: 700px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        h2 {
+            color: #007799;
+            border-bottom: 2px solid #e0e0e0;
+            padding-bottom: 8px;
+            margin-bottom: 15px;
+        }
+        h3 {
+            color: #444;
+            margin-top: 15px;
+            margin-bottom: 5px;
+        }
+        p {
+            margin-bottom: 12px;
+        }
+        .btn {
+            display: inline-block;
+            background-color: #007799;
+            color: #fff;
+            padding: 8px 16px;
+            text-decoration: none;
+            border-radius: 4px;
+            font-size: 0.9rem;
+            margin-top: 5px;
+        }
+        .btn:hover {
+            background-color: #005f7a;
+        }
+        .vendor-list {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .vendor-list li {
+            background: #f4f4f4;
+            border: 1px solid #ddd;
+            padding: 8px 14px;
+            border-radius: 4px;
+            font-weight: bold;
+            color: #555;
+        }
 
-					<div id="banner">					
-						<h2>Welcome to Quality PC</h2>
-						<span>Serving Oklahoma since 1991!</span>
-					</div>
+        /* Footer */
+        footer {
+            background-color: #2c3e50;
+            color: #ecf0f1;
+            text-align: center;
+            padding: 25px 20px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
 
-				</div>
-			</div>
-			<div id="main">
-				<div class="container">
-					<div class="row main-row">
-						<div class="4u 12u(mobile)">
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <a href="#home" class="logo-box">QUALITY PC</a>
+            <nav>
+                <a href="#home">Homepage</a>
+                <a href="#services">Services</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
 
-							<section>
-								<h2>Quality PC</h2>
-								<p>4940 East 73rd Street<br>Tulsa, Oklahoma 74136<br>918-665-8588 Voice<br>918-665-3089 Fax<br>Sales@QualityPCok.com<br><strong>Hours<br>Monday-Friday<br>8am-4pm</strong></p>
-								<footer class="controls">
-									<a href="https://www.google.com/maps/place/Quality+PC/@36.0574593,-95.9222637,17z/data=!3m1!4b1!4m5!3m4!1s0x87b68d117301b0bb:0xc44c84e2bf1d6591!8m2!3d36.057455!4d-95.920075" class="button">Directions</a>
-								</footer>
-							</section>
+    <!-- Hero Banner -->
+    <section class="hero" id="home">
+        <div class="hero-inner">
+            <h1>Welcome to Quality PC</h1>
+            <p>Serving Oklahoma since 1991!</p>
+        </div>
+    </section>
 
-						</div>
-						<div class="4u 12u(mobile)">
+    <!-- Main Content -->
+    <main>
+        <div class="grid">
+            <!-- Location & Contact Info -->
+            <section id="contact">
+                <h2>Quality PC</h2>
+                <p>
+                    <strong>Address:</strong><br>
+                    4940 East 73rd Street<br>
+                    Tulsa, Oklahoma 74136
+                </p>
+                <p>
+                    <strong>Phone &amp; Email:</strong><br>
+                    Voice: <a href="tel:9186658588">918-665-8588</a><br>
+                    Fax: 918-665-3089<br>
+                    Email: <a href="mailto:Sales@QualityPCok.com">Sales@QualityPCok.com</a>
+                </p>
+                <p>
+                    <strong>Hours:</strong><br>
+                    Monday – Friday: 8:00 AM – 4:00 PM
+                </p>
+                <a href="https://maps.google.com/?q=4940+East+73rd+Street+Tulsa+Oklahoma+74136" target="_blank" class="btn">Get Directions</a>
+            </section>
 
-							<section>
-								<h2>Vendors</h2>
-								<div>
-									<div class="row">
-										<div class="6u 12u(mobile)">
-											<ul class="link-list">
-											<li><a href="http://microsoft.com"></a></li>
-												</li><a href="http://Intel.com">
-<img src="images/intel.png" alt="Go" width="65" height="65" border="0"></li>
-												<li><a href="http://microsoft.com"></a></li>
-												
-												</li><a href="http://microsoft.com">
-<img src="images/microsoft.jpg" alt="Go" width="150" height="47" border="0"></li>
+            <!-- Services -->
+            <section id="services">
+                <h2>Services</h2>
+                <p>Here are a few of the services we offer:</p>
+                
+                <h3>Networking and Infrastructure</h3>
+                <p>Bringing expert experience to get things done right.</p>
 
-	 									   		
-												<li><a href="http://juniper.net">
-<img src="images/juniper.png" alt="Go" width="120" height="35" border="0"></li>
+                <h3>Custom Built Machines</h3>
+                <p>We offer custom built machines, built to your specifications! From servers to desktop computers we offer everything you need. We always use the latest technology!</p>
+            </section>
+        </div>
 
-	 						  		  	 		<li><a href="http://microsoft.com"></a></li>
-												
-												</li><a href="http://brocade.com">
-<img src="images/brocade.png" alt="Go" width="150" height="28" border="0"></li>
+        <hr style="border: 0; border-top: 1px solid #eee; margin: 20px 0;">
 
-	 						  		  	 		  <li><a href="http://microsoft.com"></a></li>
+        <!-- Vendors & Office -->
+        <div class="grid">
+            <section>
+                <h2>Vendors</h2>
+                <p>Partnering with industry-leading hardware and technology providers:</p>
+                <ul class="vendor-list">
+                    <li>HPE (Hewlett Packard Enterprise)</li>
+                    <!-- Add additional vendor names or <img> logos here -->
+                    <li>Microsoft</li>
+                    <li>Intel</li>
+                    <li>Dell</li>
+                </ul>
+            </section>
 
-												</li><a href="http://hpe.com">
-<img src="images/hpe.png" alt="Go" width="100" height="42" border="0"></li>
-	 						  		  	 		  <li><a href="http://microsoft.com"></a></li>
-	 					  		   			   <a href="http://lenovo.com">
-<img src="images/lenovo.png"  width="120" height="35">
-											</ul>
-										</div>
-										<div class="6u 12u(mobile)">
-											<ul class="link-list">
-												<a href="http://asus.com">
-<img src="images/asus.jpg"  width="120" height="27"></li>
-												<li><a href="http://tripplite.com">
-<img src="images/tripplite.png"  width="120" height="60"></li>
-												<li><a href="http://nvidia.com">
-<img src="images/nvidia.png"  width="120" height="48"></li>
-												<li><a href="http://logitech.com">
-<img src="images/logitech.png"  width="120" height="30"></li>
-												<li><a href="http://lenovo.com"></a></li>
-											</ul>
-											
-										</div>
-										
-									</div>
-									
-								</div>
-							</section>
+            <section>
+                <h2>Our Office</h2>
+                <p>Visit our Tulsa location during business hours or reach out to our sales team to discuss custom hardware builds and enterprise networking solutions.</p>
+                <!-- Placeholder for an office photo: <img src="office.jpg" alt="Quality PC Office" style="max-width:100%; border-radius:4px;"> -->
+            </section>
+        </div>
+    </main>
 
-						</div>
-						<div class="4u 12u(mobile)">
+    <!-- Footer -->
+    <footer>
+        <p><strong>Quality PC</strong> — Serving Oklahoma since 1991!</p>
+        <p>&copy; 2026 Quality PC. All rights reserved.</p>
+    </footer>
 
-							<section>
-
-								</li><img src="images/sales.jpg" alt="Go to HPE" width="500" height="555" border="0"></li>
-								<footer class="controls">
-
-								</footer>
-							</section>
-
-						</div>
-					</div>
-					<div class="row main-row">
-						<div class="6u 12u(mobile)">
-						
-
-
-							<section>
-
-						</div>
-						<div class="4u 12u(mobile)">
-
-							
-
-						</div>
-					</div>
-					<div class="row main-row">
-						<div class="6u 12u(mobile)">
-
-							<section>
-								<h2>Services</h2>
-								<p>Here are a few of the services we offer:</p>
-								<ul class="big-image-list">
-									<li>
-										<img src="images/qpcrack.jpg" alt="" class="left" /></a>
-										<h3>Networking and Infrastructure</h3>
-										<p>Bringing expert experience to get things done right.</p>
-									</li>
-
-										<img src="images/qpcdesktop1.jpg" alt="" class="left" /></a>
-										<h3>Custom Built machines</h3>
-										<p>We offer custom built machines, built to your specifications!<br>From servers to desktop computers we offer everything you need.<br>We always use the latest technology!</p>
-									</li>
-								</ul>
-							</section>
-
-						</div>
-						<div class="6u 12u(mobile)">
-
-							<article class="blog-post">
-								<h2>Our Office</h2>
-								<img src="images/qpcoffice.jpg" alt="" class="top blog-post-image" /></a>
-								<h3>Quality PC</h3>
-								<p>Serving Oklahoma since 1991!</p>
-								<footer class="controls">
-
-								</footer>
-							</article>
-
-						</div>
-					</div>
-				</div>
-			</div>
-			<div id="footer-wrapper">
-				<div class="container">
-					<div class="row">
-						<div class="8u 12u(mobile)">
-
-							<section>
-								
-									</div>
-								</div>
-							</section>
-
-						
-					</div>
-					<div class="row">
-						<div class="12u">
-
-							<div id="copyright">
-								&copy; Quality PC. All rights reserved. 
-							</div>
-
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/skel.min.js"></script>
-			<script src="assets/js/skel-viewport.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<!--[if lte IE 8]><script src="assets/js/ie/respond.min.js"></script><![endif]-->
-			<script src="assets/js/main.js"></script>
-
-	</body>
+</body>
 </html>
