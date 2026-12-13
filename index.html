@@ -19,27 +19,41 @@
         }
         /* Header & Navigation */
         header {
-            background-color: #007799; /* Teal blue banner */
+            background-color: #007799;
             color: #fff;
-            padding: 20px;
+            padding: 12px 20px;
             border-bottom: 4px solid #005f7a;
-        }
+
+            /* Keeps the header & top-left logo pinned while scrolling */
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+		}
         .header-container {
             max-width: 1000px;
             margin: 0 auto;
             display: flex;
             justify-content: space-between;
             align-items: center;
+			gap: 16px;
         }
         .logo-box {
+		    display: inline-flex;
+			align-items: center;
             background: #fff;
-            color: #2b3a8c;
-            padding: 10px 15px;
-            font-weight: bold;
-            font-size: 1.2rem;
+            #color: #2b3a8c;
+            padding: 6px 10px;
+            #font-weight: bold;
+            #font-size: 1.2rem;
             border-radius: 4px;
             text-decoration: none;
+			flex-shrink: 0; /* Prevents logo from shrinking on narrow screens */
         }
+		.logo-box img {
+		    display: block;
+			height: 44px; /* Adjust height to fit your header bar */
+			width: auto;
+		}
         nav a {
             color: #fff;
             text-decoration: none;
@@ -152,7 +166,9 @@
     <!-- Header -->
     <header>
         <div class="header-container">
-            <a href="#home" class="logo-box">QUALITY PC</a>
+			<a href="#home" class="logo-box" aria-label="Quality PC Home">
+				<img src="images/qpclogo.jpg" alt="Quality PC Logo">
+			</a>
             <nav>
                 <a href="#home">Homepage</a>
                 <a href="#services">Services</a>
